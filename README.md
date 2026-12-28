@@ -2,6 +2,10 @@
 
 A first-person dungeon game in the spirit of the 1990s, made by **Blazeinit Studios**. Light a torch, draw a rune, and find out who put you in the ground.
 
+<h2 align="center"><a href="https://github.com/Blazeinit/Sungrave-release/releases/latest">⬇ Download Sunsgrave for Windows</a></h2>
+
+<p align="center">For 64-bit Windows 10 or newer. Choose the file that starts with <b>Sunsgrave-Setup</b>.</p>
+
 <img src="docs/page/story.png" width="100%" alt="The story">
 
 There used to be two suns. The big one gave light. The small one flew low and kept the ground warm, and people said good morning to it over the washing.
