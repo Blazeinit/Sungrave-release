@@ -2,9 +2,9 @@
 
 A first-person dungeon game in the spirit of the 1990s, made by **Blazeinit Studios**. Light a torch, draw a rune, and find out who put you in the ground.
 
-<h2 align="center"><a href="https://github.com/Blazeinit/Sungrave-release/releases/latest">⬇ Download Sunsgrave for Windows</a></h2>
+<h2 align="center"><a href="https://github.com/Blazeinit/Sungrave-release/archive/refs/heads/download.zip">⬇ Download Sunsgrave for Windows</a></h2>
 
-<p align="center">For 64-bit Windows 10 or newer. Choose the file that starts with <b>Sunsgrave-Setup</b>.</p>
+<p align="center">For 64-bit Windows 10 or newer. It is one zip of about 180 MB. <b>Extract it first</b> (right-click, Extract All), then open <b>Sunsgrave-Setup</b>.</p>
 
 <img src="docs/page/story.png" width="100%" alt="The story">
 
@@ -55,9 +55,9 @@ You can change most keys in Settings.
 
 <img src="docs/page/download.png" width="100%" alt="Download">
 
-<h3 align="center"><a href="https://github.com/Blazeinit/Sungrave-release/releases/latest">Get the Windows installer</a></h3>
+<h3 align="center"><a href="https://github.com/Blazeinit/Sungrave-release/archive/refs/heads/download.zip">Get the Windows installer</a></h3>
 
-On that page, choose the file that starts with **Sunsgrave-Setup**. It comes with a launcher that plays the game, brings updates and opens the manual. You'll need 64-bit Windows 10 or newer, and no connection to play.
+Extract the whole zip first, then open **Sunsgrave-Setup** and leave the `files` folder beside it. The game comes with a launcher that plays the game, brings updates and opens the manual. You'll need 64-bit Windows 10 or newer, and no connection to play.
 
 Windows may say that it doesn't know the publisher. Choose **More info**, then **Run anyway**.
 
