@@ -1,0 +1,9 @@
+Sunsgrave
+Someone buried you too soon.
+
+1. Extract the whole zip first (right-click it, then Extract All).
+2. Open Sunsgrave-Setup. Leave the "files" folder beside it.
+3. If Windows does not know the publisher, choose More info, then Run anyway.
+
+You need 64-bit Windows 10 or newer.
+Blazeinit Studios
