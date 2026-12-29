@@ -10,6 +10,8 @@ A first-person dungeon game in the spirit of the 1990s, made by **Blazeinit Stud
 
 <h3 align="center"><a href="trailer/sunsgrave-trailer.mp4">▶ Watch the trailer</a></h3>
 
+<p align="center"><a href="trailer/sunsgrave-trailer-full-quality.mp4?raw=true">Download it in full quality</a> (44 MB)</p>
+
 <img src="docs/page/story.png" width="100%" alt="The story">
 
 There used to be two suns. The big one gave light. The small one flew low and kept the ground warm, and people said good morning to it over the washing.
