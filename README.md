@@ -6,11 +6,7 @@ A first-person dungeon game in the spirit of the 1990s, made by **Blazeinit Stud
 
 <p align="center">For 64-bit Windows 10 or newer. It is one zip of about 180 MB. <b>Extract it first</b> (right-click, Extract All), then open <b>Sunsgrave-Setup</b>.</p>
 
-<p align="center"><a href="trailer/sunsgrave-trailer.mp4"><img src="docs/page/trailer.webp" width="85%" alt="Watch the trailer"></a></p>
-
-<h3 align="center"><a href="trailer/sunsgrave-trailer.mp4">▶ Watch the trailer</a></h3>
-
-<p align="center"><a href="trailer/sunsgrave-trailer-full-quality.mp4?raw=true">Download it in full quality</a> (44 MB)</p>
+<p align="center"><img src="docs/page/trailer.webp" width="85%" alt="Shots from the trailer"></p>
 
 <img src="docs/page/story.png" width="100%" alt="The story">
 
